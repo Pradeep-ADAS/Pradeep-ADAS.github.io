@@ -73,6 +73,12 @@ article.proj{padding:0;overflow:hidden}
 .timeline li:last-child{padding-bottom:0}
 .timeline li::before{content:"";position:absolute;left:-10px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:3px solid #f2b705}
 .timeline .muted{font-size:.9rem}
+.ticker{position:fixed;left:0;right:0;bottom:0;z-index:6;overflow:hidden;white-space:nowrap;background:var(--band);color:#fff;border-top:3px solid #f2b705;font-weight:600}
+.ticker p{display:inline-block;margin:0;padding:7px 0;padding-left:100%;animation:run 20s linear infinite}
+.ticker:hover p{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-100%)}}
+footer{padding-bottom:56px}
+@media (prefers-reduced-motion:reduce){.ticker{white-space:normal;text-align:center}.ticker p{animation:none;padding:7px 12px}}
 </style>
 </head>
 <body>
@@ -257,6 +263,7 @@ article.proj{padding:0;overflow:hidden}
 </section>
 </main>
 <footer class="wrap"><p class="muted">© 2026 Pradeep Madana Gopalan</p></footer>
+<div class="ticker"><p>🟢 Actively seeking new opportunities &nbsp;•&nbsp; Valid work permit for Germany &nbsp;•&nbsp; Open to relocation</p></div>
 <script>
 (function(){
   var stage=document.querySelector('.stage'), cards=stage.querySelectorAll('.job'), n=cards.length, i=0;
