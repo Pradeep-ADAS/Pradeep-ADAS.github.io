@@ -84,6 +84,14 @@ footer{padding-bottom:56px}
 .ref svg{width:56px;height:56px;flex:none;fill:var(--line)}
 .ref svg g{fill:var(--muted)}
 .ref p{margin:0;line-height:1.4}
+.more{font:inherit;font-size:.9rem;margin-top:10px;padding:5px 14px;border:1px solid #f2b705;border-radius:6px;background:none;color:inherit;cursor:pointer}
+.stage.on .job:not(.main) .more{pointer-events:none}
+dialog{width:min(560px,92vw);border:2px solid #f2b705;border-radius:10px;background:var(--bg);color:var(--ink);padding:22px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.stats div{border:1px solid var(--line);border-radius:8px;padding:14px;text-align:center}
+.stats span{display:block;font-size:1.8rem}
+.stats strong{display:block;font-size:1.8rem;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -127,12 +135,12 @@ footer{padding-bottom:56px}
   <article class="job ai">
     <!-- Logo: replace the text with <img src="images/daimler.png" alt="Daimler logo"> -->
     <div class="logo"><img src="images/daimler.png" alt="Daimler logo"></div>
-    <div><h3>Daimler Truck AG</h3><p>Master Thesis, AI Powertrain Optimisation</p><p class="muted">Stuttgart · Jul 2025 – Mar 2026</p></div>
+    <div><h3>Daimler Truck AG</h3><p>Master Thesis, AI Powertrain Optimisation</p><p class="muted">Stuttgart · Jul 2025 – Mar 2026</p><button type="button" class="more" data-d="d-daimler">Key contributions</button></div>
   </article>
   <article class="job">
     <!-- Logo: replace the text with <img src="images/bosch.png" alt="Bosch logo"> -->
     <div class="logo"><img src="images/bosch.png" alt="Bosch logo"></div>
-    <div><h3>Robert Bosch GmbH</h3><p>Intern, vehicle dynamics controls (V&amp;V)</p><p class="muted">Stuttgart · Oct 2024 – Apr 2025</p></div>
+    <div><h3>Robert Bosch GmbH</h3><p>Intern, vehicle dynamics controls (V&amp;V)</p><p class="muted">Stuttgart · Oct 2024 – Apr 2025</p><button type="button" class="more" data-d="d-bosch">Key contributions</button></div>
   </article>
   <article class="job">
     <!-- Logo: replace the text with <img src="images/ika.png" alt="ika logo"> -->
@@ -142,7 +150,7 @@ footer{padding-bottom:56px}
   <article class="job">
     <!-- Logo: replace the text with <img src="images/raptee.png" alt="Raptee logo"> -->
     <div class="logo">Raptee</div>
-    <div><h3>Raptee.HV (electric two-wheeler startup)</h3><p>Vehicle Dynamics Engineer</p><p class="muted">Chennai · Jan 2021 – Jun 2022</p></div>
+    <div><h3>Raptee.HV (electric two-wheeler startup)</h3><p>Vehicle Dynamics Engineer</p><p class="muted">Chennai · Jan 2021 – Jun 2022</p><button type="button" class="more" data-d="d-raptee">Key contributions</button></div>
   </article>
   <article class="job">
     <!-- Logo: replace the text with <img src="images/siemens.png" alt="Siemens logo"> -->
@@ -276,6 +284,31 @@ footer{padding-bottom:56px}
 </main>
 <footer class="wrap"><p class="muted">© 2026 Pradeep Madana Gopalan</p></footer>
 <div class="ticker"><p>🟢 Actively seeking new opportunities &nbsp;•&nbsp; Valid work permit for Germany &nbsp;•&nbsp; Open to relocation across the EU &nbsp;•&nbsp; Available immediately</p></div>
+<dialog id="d-daimler" aria-labelledby="t-daimler"><h3 id="t-daimler">Daimler Truck AG</h3>
+  <div class="stats">
+    <div><span aria-hidden="true">🗄️</span><strong>400B+</strong>rows of telematics data processed</div>
+    <div><span aria-hidden="true">🧩</span><strong>8</strong>operational use cases from truck clustering</div>
+    <div><span aria-hidden="true">🚛</span><strong>21,000+</strong>trucks across 300+ EU customers analysed</div>
+    <div><span aria-hidden="true">⛽</span><strong>1.5–2.5%</strong>potential annual average fuel reduction per fleet</div>
+  </div>
+  <form method="dialog"><button class="more">Close</button></form>
+</dialog>
+<dialog id="d-bosch" aria-labelledby="t-bosch"><h3 id="t-bosch">Robert Bosch GmbH</h3>
+  <div class="stats">
+    <div><span aria-hidden="true">⏱️</span><strong>70–75%</strong>shorter pre-release V&amp;V process</div>
+    <div><span aria-hidden="true">🛣️</span><strong>150+</strong>driving manoeuvres in test scenarios</div>
+    <div><span aria-hidden="true">🛡️</span><strong>3</strong>driver assistance systems: TCS, ESP, RSP</div>
+  </div>
+  <form method="dialog"><button class="more">Close</button></form>
+</dialog>
+<dialog id="d-raptee" aria-labelledby="t-raptee"><h3 id="t-raptee">Raptee.HV (electric two-wheeler startup)</h3>
+  <div class="stats">
+    <div><span aria-hidden="true">🤖</span><strong>6</strong>AI-based driver assistance features</div>
+    <div><span aria-hidden="true">🎯</span><strong>96–98%</strong>digital twin correlation</div>
+    <div><span aria-hidden="true">🔌</span><strong>5+</strong>powertrain control modules integrated and tested</div>
+  </div>
+  <form method="dialog"><button class="more">Close</button></form>
+</dialog>
 <script>
 (function(){
   var stage=document.querySelector('.stage'), cards=stage.querySelectorAll('.job'), n=cards.length, i=0;
@@ -293,7 +326,7 @@ footer{padding-bottom:56px}
     btn.textContent=paused?'Play':'Pause';
   }
   var timer;
-  function restart(){clearInterval(timer);timer=setInterval(function(){if(!paused&&!hover)show(i+1)},5000)}
+  function restart(){clearInterval(timer);timer=setInterval(function(){if(!paused&&!hover&&!document.querySelector('dialog[open]'))show(i+1)},5000)}
   function go(k){show(k);restart()}
   document.getElementById('prev').onclick=function(){go(i-1)};
   document.getElementById('next').onclick=function(){go(i+1)};
@@ -301,6 +334,7 @@ footer{padding-bottom:56px}
   cards.forEach(function(c,j){c.onclick=function(){if(j!==i)go(j)}});
   stage.onpointerenter=function(e){if(e.pointerType==='mouse')hover=true};
   stage.onpointerleave=function(){hover=false};
+  document.querySelectorAll('[data-d]').forEach(function(x){x.onclick=function(){document.getElementById(x.dataset.d).showModal()}});
   show(0);restart();
 })();
 </script>
