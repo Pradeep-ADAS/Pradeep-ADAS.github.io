@@ -107,6 +107,10 @@ header a svg{width:20px;height:20px;vertical-align:-4px}
 .cols>div{border:1px solid var(--line);border-top:4px solid #f2b705;border-radius:8px;padding:14px}
 .cols details{border-top:1px solid var(--line);padding:8px 0;margin-top:8px;font-size:.92rem}
 .cols summary{cursor:pointer;font-weight:600}
+:root{--tint:#e9eff6}
+@media (prefers-color-scheme:dark){:root{--tint:#16212d}}
+main section{border-bottom:0}
+main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax var(--tint);clip-path:inset(0 -100vmax)}
 </style>
 </head>
 <body>
