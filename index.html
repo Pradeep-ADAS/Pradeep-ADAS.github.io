@@ -103,9 +103,10 @@ header a svg{width:20px;height:20px;vertical-align:-4px}
 @media (max-width:700px){.timeline li.rag{padding-right:0;padding-bottom:126px;background-position:24px calc(100% - 16px);background-size:208px 80px}}
 .scholar{display:inline-flex;align-items:center;gap:6px;margin-left:10px;vertical-align:middle;font-size:.9rem;font-weight:400;border:1px solid var(--line);border-radius:6px;padding:4px 12px;text-decoration:none}
 .scholar svg{width:20px;height:20px}
-.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px;text-align:center}
-.counts div{border:1px solid var(--line);border-radius:8px;padding:12px 6px;font-size:.9rem}
-.counts strong{display:block;font-size:2.2rem;color:var(--accent)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;align-items:start}
+.cols>div{border:1px solid var(--line);border-top:4px solid #f2b705;border-radius:8px;padding:14px}
+.cols details{border-top:1px solid var(--line);padding:8px 0;margin-top:8px;font-size:.92rem}
+.cols summary{cursor:pointer;font-weight:600}
 </style>
 </head>
 <body>
@@ -262,27 +263,22 @@ header a svg{width:20px;height:20px;vertical-align:-4px}
 
 <section id="research">
   <h2>Research &amp; Innovation <a class="scholar" href="https://scholar.google.com/citations?user=YOUR-SCHOLAR-ID"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 0 11l12 8 8-5.3V19h2V11z"/><path d="M5 17v2c4 3 10 3 14 0v-2l-7 4z"/></svg> Google Scholar</a></h2>
-  <div class="counts">
-    <div><strong>3</strong>Publications</div>
-    <div><strong>3</strong>Conference presentations</div>
-    <div><strong>1</strong>Provisional patent</div>
+  <p class="muted">Click an item for its full title.</p>
+  <div class="cols">
+    <div><h3>📄 3 Publications</h3>
+      <details><summary>ML for acoustics</summary>Prediction of Acoustic Performance using ML techniques</details>
+      <details><summary>EV battery thermal management</summary>Battery Thermal Management System for Electric Vehicles using Phase Change Materials</details>
+      <details><summary>Methane HCCI engine</summary>Performance and emission characteristics of a methane fuelled HCCI engine at various injection location and operating speed</details>
+    </div>
+    <div><h3>🎤 3 Conference talks</h3>
+      <details><summary>ICITFES · NIT Rourkela, India</summary>International Conference on Innovations in Thermo Fluid Engineering and Sciences (ICITFES), NIT Rourkela, India</details>
+      <details><summary>SESBT · Groningen, Netherlands</summary>International Conference on Sustainable Energy Solutions for a Better Tomorrow (SESBT), University of Groningen, Netherlands</details>
+      <details><summary>PFAM · VIT Chennai, India</summary>International Conference on Processing and Fabrication of Advanced Materials (PFAM), Vellore Institute of Technology, Chennai</details>
+    </div>
+    <div><h3>💡 1 Provisional patent</h3>
+      <details><summary>Slip reduction for e-bikes</summary>Advanced Slip Reduction Systems (ASRS) with launch control and traction control capabilities for electric bikes</details>
+    </div>
   </div>
-  <h3>📄 Publications</h3>
-  <ul>
-    <li>Prediction of Acoustic Performance using ML techniques</li>
-    <li>Battery Thermal Management System for Electric Vehicles using Phase Change Materials</li>
-    <li>Performance and emission characteristics of a methane fuelled HCCI engine at various injection location and operating speed</li>
-  </ul>
-  <h3>🎤 Conference presentations</h3>
-  <ul>
-    <li>International Conference on Innovations in Thermo Fluid Engineering and Sciences (ICITFES), NIT Rourkela, India</li>
-    <li>International Conference on Sustainable Energy Solutions for a Better Tomorrow (SESBT), University of Groningen, Netherlands</li>
-    <li>International Conference on Processing and Fabrication of Advanced Materials (PFAM), Vellore Institute of Technology, Chennai</li>
-  </ul>
-  <h3>💡 Provisional patent</h3>
-  <ul>
-    <li>Advanced Slip Reduction Systems (ASRS) with launch control and traction control capabilities for electric bikes</li>
-  </ul>
 </section>
 
 <section id="blog">
