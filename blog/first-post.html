@@ -15,7 +15,7 @@ h2{margin-top:32px}
 <body>
 <p><a href="../index.html#blog">← Back to home</a></p>
 <h1>Grounding AI in Engineering Reality: RAG in Automotive</h1>
-<p>21 December 2026</p>
+<p>21 November 2026</p>
 
 <p>A large language model can explain what a fault code is. It usually cannot tell you what a particular code means on a particular vehicle, with a particular software release, unless someone gives it that information. Retrieval-augmented generation (RAG) is one way to do that.</p>
 
@@ -37,6 +37,14 @@ h2{margin-top:32px}
 <p><strong>Documents are messy.</strong> Tables, wiring diagrams and signal definitions are difficult to split and search. Exact identifiers, such as fault codes, often need keyword search alongside semantic search.</p>
 <p><strong>It can still be wrong.</strong> RAG can reduce made-up answers but does not remove them. Sources should be visible, and safety-relevant outputs need human review.</p>
 <p><strong>Data is sensitive.</strong> Access rights must apply at retrieval time, so people only see what they are allowed to see.</p>
+
+<h2>Sample projects and applications</h2>
+<p>These are project ideas to illustrate the approach.</p>
+<ul>
+<li><strong>Fault code assistant:</strong> search service documents by code and symptom, and answer with page references.</li>
+<li><strong>Requirements checker:</strong> retrieve similar requirements and flag possible duplicates or conflicts for review.</li>
+<li><strong>Test case helper:</strong> draft test cases from a requirement and comparable past tests.</li>
+</ul>
 
 <h2>My takeaway</h2>
 <p>In automotive, I see the value of RAG less in clever conversation and more in traceability: finding the right information and showing where it came from. A good first project is a narrow one, with clean documents, a set of test questions and a clear measure of whether the right passage was retrieved.</p>
