@@ -115,6 +115,9 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
 @media (max-width:700px){.timeline li.sdv{padding-right:0;padding-bottom:126px;background-position:24px calc(100% - 16px);background-size:208px 80px}}
 .timeline li.world{min-height:126px;padding-right:280px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 100' fill='none' stroke='%235b8fd0' stroke-width='2.5' stroke-linejoin='round'%3E%3Ccircle cx='48' cy='50' r='40'/%3E%3Cellipse cx='48' cy='50' rx='18' ry='40'/%3E%3Cpath d='M8 50H88M15 28H81M15 72H81M100 50H128m-8-7l8 7-8 7'/%3E%3Cpath stroke='%23f2b705' d='M142 92L178 34H206L246 92M192 40v10m0 10v10m0 10v10'/%3E%3Cpath d='M228 8l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM156 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z'/%3E%3C/svg%3E") right top/220px 85px no-repeat}
 @media (max-width:700px){.timeline li.world{padding-right:0;padding-bottom:126px;background-position:24px calc(100% - 16px);background-size:208px 80px}}
+.info a{display:inline-flex;align-items:center;gap:8px;border:1px solid #8fa6bd;border-radius:6px;padding:6px 12px;text-decoration:none;color:var(--ink);font-size:.85rem}
+.info a:hover{border-color:#f2b705}
+.info a::before{content:"";width:18px;height:18px;flex:none;background:currentColor;--gh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z'/%3E%3C/svg%3E");-webkit-mask:var(--gh) center/contain no-repeat;mask:var(--gh) center/contain no-repeat}
 </style>
 </head>
 <body>
@@ -239,7 +242,7 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
       <div class="info"><h3>Supervised Automotive NVH Acoustic Modelling</h3><a href="https://github.com/pradeepmadanagopalan-hash/Supervised-Automotive-NVH-Acoustic-Modeling">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project4.jpg -->
+      <!-- Picture: images/Perception_Intro_gif.gif -->
       <div class="pic"><img src="images/Perception_Intro_gif.gif" alt="Autonomous Driving Perception Pipeline" onerror="this.remove()"></div>
       <div class="info"><h3>Autonomous Driving Perception Pipeline</h3><a href="https://github.com/pradeepmadanagopalan-hash/Autonomous-Driving-Perception-Pipeline">View GitHub Repository</a></div>
     </article>
@@ -249,7 +252,7 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
       <div class="info"><h3>CARLA Path Tracking Controller</h3><a href="https://github.com/pradeepmadanagopalan-hash/CARLA-Path-Tracking-Controller">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project6.jpg -->
+      <!-- Picture: images/Multi_Sensor_Intro_gif.gif -->
       <div class="pic"><img src="images/Multi_Sensor_Intro_gif.gif" alt="Multi sensor fusion and state estimation" onerror="this.remove()"></div>
       <div class="info"><h3>Multi sensor fusion and state estimation</h3><a href="https://github.com/pradeepmadanagopalan-hash/Multi-Sensor-EKF-Localization">View GitHub Repository</a></div>
     </article>
@@ -259,27 +262,27 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
       <div class="info"><h3>KPI Generator from raw telemetry data</h3><a href="https://github.com/pradeepmadanagopalan-hash/Raw-Data-to-KPI">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project8.jpg -->
+      <!-- Picture: images/Stereo_Intro_gif.gif -->
       <div class="pic"><img src="images/Stereo_Intro_gif.gif" alt="Computer Vision: Stereo Depth Estimation and Obstacle Detection" onerror="this.remove()"></div>
       <div class="info"><h3>Computer Vision: Stereo Depth Estimation and Obstacle Detection</h3><a href="https://github.com/pradeepmadanagopalan-hash/Stereo-Vision-Depth-Map">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project9.jpg -->
+      <!-- Picture: images/SOTIF_Intro_gif.gif -->
       <div class="pic"><img src="images/SOTIF_Intro_gif.gif" alt="SOTIF Validation of Automatic Emergency Braking (ISO 21448)" onerror="this.remove()"></div>
       <div class="info"><h3>SOTIF Validation of Automatic Emergency Braking (ISO 21448)</h3><a href="https://github.com/pradeepmadanagopalan-hash/SOTIF-AEB-Monte-Carlo-Analysis">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project10.jpg -->
+      <!-- Picture: images/NLP_Intro_gif.gif -->
       <div class="pic"><img src="images/NLP_Intro_gif.gif" alt="NLP Requirements Extraction for Safety-Critical Regulations" onerror="this.remove()"></div>
       <div class="info"><h3>NLP Requirements Extraction for Safety-Critical Regulations</h3><a href="https://github.com/pradeepmadanagopalan-hash/Requirements-Extraction-Engine-NLP">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project11.jpg -->
+      <!-- Picture: images/TCS_Intro_gif.gif -->
       <div class="pic"><img src="images/TCS_Intro_gif.gif" alt="EV Slip Controller - Digital Twin" onerror="this.remove()"></div>
       <div class="info"><h3>EV Slip Controller - Digital Twin</h3><a href="https://github.com/pradeepmadanagopalan-hash/EV-Slip-Control-Digital-Twin">View GitHub Repository</a></div>
     </article>
     <article class="proj">
-      <!-- Picture: images/project12.jpg -->
+      <!-- Picture: images/DAS_Intro_gif.gif -->
       <div class="pic"><img src="images/DAS_Intro_gif.gif" alt="Model-Based Development of Commercial Vehicle Driver Assistance Systems" onerror="this.remove()"></div>
       <div class="info"><h3>Model-Based Development of Commercial Vehicle Driver Assistance Systems</h3><a href="https://github.com/pradeepmadanagopalan-hash/DAS-Development-Validation-Verification">View GitHub Repository</a></div>
     </article>
