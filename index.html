@@ -99,6 +99,8 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .contacts svg{width:30px;height:30px;flex:none;color:var(--accent)}
 .contacts strong{display:block}
 header a svg{width:20px;height:20px;vertical-align:-4px}
+.timeline li.rag{min-height:100px;padding-right:280px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 100' fill='none' stroke='%235b8fd0' stroke-width='2.5' stroke-linejoin='round'%3E%3Cpath d='M18 22V8H52V64H42M10 30V18H44V74H36'/%3E%3Cpath d='M2 30H36V86H2ZM8 44H30M8 56H30M8 68H22M60 48H82m-7-6l7 6-7 6'/%3E%3Ccircle cx='110' cy='44' r='18'/%3E%3Cpath d='M123 57L137 71M145 48H167m-7-6l7 6-7 6'/%3E%3Cpath stroke='%23f2b705' d='M180 18H256V70H212L196 84V70H180Z'/%3E%3Ctext x='218' y='52' text-anchor='middle' font-family='Segoe UI,sans-serif' font-size='22' font-weight='bold' fill='%23f2b705' stroke='none'%3ERAG%3C/text%3E%3C/svg%3E") right top/260px 100px no-repeat}
+@media (max-width:700px){.timeline li.rag{padding-right:0;padding-bottom:126px;background-position:24px calc(100% - 16px);background-size:208px 80px}}
 </style>
 </head>
 <body>
@@ -257,8 +259,8 @@ header a svg{width:20px;height:20px;vertical-align:-4px}
   <h2>Blog</h2>
   <ul class="timeline">
     <!-- Newest first. Copy one li block for each new post -->
-    <li>
-      <span class="muted">21 December 2026</span>
+    <li class="rag">
+      <span class="muted">29 December 2026</span>
       <h3>Grounding AI in Engineering Reality: RAG in Automotive</h3>
       <a href="blog/first-post.html">Read More →</a>
     </li>
