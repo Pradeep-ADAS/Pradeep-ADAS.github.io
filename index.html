@@ -253,7 +253,38 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
       <div class="pic"><img src="images/project6.jpg" alt="Multi sensor fusion and state estimation" onerror="this.remove()"></div>
       <div class="info"><h3>Multi sensor fusion and state estimation</h3><a href="https://github.com/pradeepmadanagopalan-hash/Multi-Sensor-EKF-Localization">View GitHub Repository</a></div>
     </article>
+    <article class="proj">
+      <!-- Picture: upload images/project7.jpg to show it here -->
+      <div class="pic"><img src="images/project7.jpg" alt="[Project 7 title]" onerror="this.remove()"></div>
+      <div class="info"><h3>[Project 7 title]</h3><a href="https://github.com/pradeepmadanagopalan-hash?tab=repositories">View GitHub Repository</a></div>
+    </article>
+    <article class="proj">
+      <!-- Picture: upload images/project8.jpg to show it here -->
+      <div class="pic"><img src="images/project8.jpg" alt="[Project 8 title]" onerror="this.remove()"></div>
+      <div class="info"><h3>[Project 8 title]</h3><a href="https://github.com/pradeepmadanagopalan-hash?tab=repositories">View GitHub Repository</a></div>
+    </article>
+    <article class="proj">
+      <!-- Picture: upload images/project9.jpg to show it here -->
+      <div class="pic"><img src="images/project9.jpg" alt="[Project 9 title]" onerror="this.remove()"></div>
+      <div class="info"><h3>[Project 9 title]</h3><a href="https://github.com/pradeepmadanagopalan-hash?tab=repositories">View GitHub Repository</a></div>
+    </article>
+    <article class="proj">
+      <!-- Picture: upload images/project10.jpg to show it here -->
+      <div class="pic"><img src="images/project10.jpg" alt="[Project 10 title]" onerror="this.remove()"></div>
+      <div class="info"><h3>[Project 10 title]</h3><a href="https://github.com/pradeepmadanagopalan-hash?tab=repositories">View GitHub Repository</a></div>
+    </article>
+    <article class="proj">
+      <!-- Picture: upload images/project11.jpg to show it here -->
+      <div class="pic"><img src="images/project11.jpg" alt="[Project 11 title]" onerror="this.remove()"></div>
+      <div class="info"><h3>[Project 11 title]</h3><a href="https://github.com/pradeepmadanagopalan-hash?tab=repositories">View GitHub Repository</a></div>
+    </article>
+    <article class="proj">
+      <!-- Picture: upload images/project12.jpg to show it here -->
+      <div class="pic"><img src="images/project12.jpg" alt="[Project 12 title]" onerror="this.remove()"></div>
+      <div class="info"><h3>[Project 12 title]</h3><a href="https://github.com/pradeepmadanagopalan-hash?tab=repositories">View GitHub Repository</a></div>
+    </article>
   </div>
+  <div class="ctl pager" style="margin-top:18px"><button type="button" id="pprev" aria-label="Previous projects">‹</button><span id="pcount" aria-live="polite"></span><button type="button" id="pnext" aria-label="Next projects">›</button></div>
 </section>
 
 <section id="research">
@@ -395,6 +426,19 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
     },function(){location.href=mail.href});
   };
   show(0);restart();
+})();
+</script>
+<script>
+(function(){
+  var tiles=document.querySelectorAll('.proj'), size=6, page=0, pages=Math.ceil(tiles.length/size);
+  function show(p){
+    page=(p+pages)%pages;
+    tiles.forEach(function(t,j){t.hidden=Math.floor(j/size)!==page});
+    document.getElementById('pcount').textContent=(page+1)+' / '+pages;
+  }
+  document.getElementById('pprev').onclick=function(){show(page-1)};
+  document.getElementById('pnext').onclick=function(){show(page+1)};
+  show(0);
 })();
 </script>
 </body>
