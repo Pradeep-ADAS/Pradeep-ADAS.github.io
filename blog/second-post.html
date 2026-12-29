@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validating Software-Defined Vehicles | Pradeep Madana Gopalan</title>
+<style>
+:root{color-scheme:light dark}
+body{max-width:680px;margin:auto;padding:30px 20px;font:18px/1.7 "Segoe UI",system-ui,sans-serif}
+h1{line-height:1.2}
+h2{margin-top:32px}
+.flow{border-left:4px solid #f2b705;padding-left:14px;font-weight:600}
+</style>
+</head>
+<body>
+<p><a href="../index.html#blog">← Back to home</a></p>
+<h1>Software-Defined Vehicles: What Changes for Validation?</h1>
+<p>21 December 2026</p>
+<p>In a software-defined vehicle (SDV), many functions are shaped by software that can be updated over the air after the car has been sold. Release is no longer the finish line for validation.</p>
+<p class="flow">Change → Impact analysis → Virtual tests → Hardware and vehicle tests → Staged rollout → Field monitoring ↺</p>
+<h2>What changes</h2>
+<p><strong>Regression testing becomes continuous.</strong> A small change in one service can affect another, so teams need to know which tests each change should trigger.</p>
+<p><strong>More testing moves to virtual environments.</strong> Simulation, SiL and virtual ECUs give fast feedback. HiL and road tests remain essential to show that the models match reality.</p>
+<p><strong>Variants multiply.</strong> Vehicles on the road may combine different hardware and software versions. Validation has to cover the combinations that actually exist.</p>
+<p><strong>Safety and security travel together.</strong> UN Regulations R155 and R156 address cybersecurity and software update management. An update must be traceable, protected and recoverable if it fails.</p>
+<h2>Sample projects and applications</h2>
+<p>These are project ideas to illustrate the approach.</p>
+<ul>
+<li><strong>Smart regression selector:</strong> map software changes to requirements and run the affected tests first.</li>
+<li><strong>SiL pipeline:</strong> run braking or traction control scenarios automatically on every code change.</li>
+<li><strong>Rollout monitor:</strong> compare fleet signals before and after an update and flag unusual behaviour.</li>
+</ul>
+<h2>My takeaway</h2>
+<p>The challenge is less about running more tests and more about choosing the right ones and keeping evidence for each release. Good traceability and automation turn validation from a final gate into a continuous habit.</p>
+</body>
+</html>
