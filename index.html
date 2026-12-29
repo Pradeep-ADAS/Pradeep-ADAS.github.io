@@ -39,7 +39,8 @@ article{border:1px solid var(--line);border-radius:8px;padding:20px}
 header a{display:inline-block;border:1px solid #8fa6bd;border-radius:6px;padding:6px 14px;margin:0 8px 8px 0;text-decoration:none}
 .job{display:grid;grid-template-columns:110px 1fr;gap:20px;margin-bottom:16px}
 .logo{width:110px;height:70px;background:#fff;color:#4d5d6c;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;padding:8px}
-.logo img{max-height:100%;object-fit:contain}
+.logo{grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.logo img{width:100%;height:100%;min-height:0;object-fit:contain}
 .job p:last-child{margin:0}
 @media (max-width:600px){.job{grid-template-columns:1fr}}
 .stage.on{display:grid;overflow:hidden;padding:12px 0}
