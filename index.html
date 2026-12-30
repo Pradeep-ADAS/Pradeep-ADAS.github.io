@@ -120,6 +120,8 @@ main section:nth-of-type(even){background:var(--tint);box-shadow:0 0 0 100vmax v
 .info a:hover{border-color:#f2b705}
 .info a::before{content:"";width:18px;height:18px;flex:none;background:currentColor;--gh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z'/%3E%3C/svg%3E");-webkit-mask:var(--gh) center/contain no-repeat;mask:var(--gh) center/contain no-repeat}
 footer.wrap{padding-bottom:64px;text-align:center}
+.filter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px}
+.filter select{font:inherit;max-width:100%;padding:6px 10px;border:1px solid #8fa6bd;border-radius:6px;background:var(--bg);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -242,63 +244,71 @@ footer.wrap{padding-bottom:64px;text-align:center}
 
 <section id="projects">
   <h2>Projects</h2>
+  <p class="filter"><label for="pfilter">Show:</label>
+    <select id="pfilter">
+      <option value="all">All projects</option>
+      <option value="ai">AI/ML for Mobility</option>
+      <option value="adas">ADAS &amp; Autonomous Systems</option>
+      <option value="sys">Systems Engineering / Control Development</option>
+    </select>
+  </p>
   <div class="projects">
-    <article class="proj">
+    <article class="proj" data-cat="ai">
       <!-- Picture: images/Telemetry_Repo_Intro_gif.gif -->
       <div class="pic"><img src="images/Telemetry_Repo_Intro_gif.gif" alt="Commercial Vehicle Telemetry Analytics Pipeline" onerror="this.remove()"></div>
       <div class="info"><h3>Commercial Vehicle Telemetry Analytics Pipeline</h3><a href="https://github.com/pradeepmadanagopalan-hash/Commercial-Vehicle-Telemetry-Analytics-Pipeline">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="ai">
       <!-- Picture: images/Clustering_Intro_gif.gif -->
       <div class="pic"><img src="images/Clustering_Intro_gif.gif" alt="Unsupervised Vehicle Telemetry Clustering" style="object-position:top" onerror="this.remove()"></div>
       <div class="info"><h3>Unsupervised Vehicle Telemetry Clustering</h3><a href="https://github.com/pradeepmadanagopalan-hash/Unsupervised-Vehicle-Telemetry-Clustering">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="ai">
       <!-- Picture: images/Acoustics_Intro_gif.gif -->
       <div class="pic"><img src="images/Acoustics_Intro_gif.gif" alt="Supervised Automotive NVH Acoustic Modelling" style="object-position:top" onerror="this.remove()"></div>
       <div class="info"><h3>Supervised Automotive NVH Acoustic Modelling</h3><a href="https://github.com/pradeepmadanagopalan-hash/Supervised-Automotive-NVH-Acoustic-Modeling">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="adas">
       <!-- Picture: images/Perception_Intro_gif.gif -->
       <div class="pic"><img src="images/Perception_Intro_gif.gif" alt="Autonomous Driving Perception Pipeline" onerror="this.remove()"></div>
       <div class="info"><h3>Autonomous Driving Perception Pipeline</h3><a href="https://github.com/pradeepmadanagopalan-hash/Autonomous-Driving-Perception-Pipeline">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="adas">
       <!-- Picture: images/CARLA_Intro_gif.gif -->
       <div class="pic"><img src="images/CARLA_Intro_gif.gif" alt="CARLA Path Tracking Controller" onerror="this.remove()"></div>
       <div class="info"><h3>CARLA Path Tracking Controller</h3><a href="https://github.com/pradeepmadanagopalan-hash/CARLA-Path-Tracking-Controller">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="adas">
       <!-- Picture: images/Multi_Sensor_Intro_gif.gif -->
       <div class="pic"><img src="images/Multi_Sensor_Intro_gif.gif" alt="Multi sensor fusion and state estimation" onerror="this.remove()"></div>
       <div class="info"><h3>Multi sensor fusion and state estimation</h3><a href="https://github.com/pradeepmadanagopalan-hash/Multi-Sensor-EKF-Localization">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="ai">
       <!-- Picture: images/KPI_Intro_gif.gif -->
       <div class="pic"><img src="images/KPI_Intro_gif.gif" alt="KPI Generator from raw telemetry data" onerror="this.remove()"></div>
       <div class="info"><h3>KPI Generator from raw telemetry data</h3><a href="https://github.com/pradeepmadanagopalan-hash/Raw-Data-to-KPI">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="adas">
       <!-- Picture: images/Stereo_Intro_gif.gif -->
       <div class="pic"><img src="images/Stereo_Intro_gif.gif" alt="Computer Vision: Stereo Depth Estimation and Obstacle Detection" onerror="this.remove()"></div>
       <div class="info"><h3>Computer Vision: Stereo Depth Estimation and Obstacle Detection</h3><a href="https://github.com/pradeepmadanagopalan-hash/Stereo-Vision-Depth-Map">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="sys">
       <!-- Picture: images/SOTIF_Intro_gif.gif -->
       <div class="pic"><img src="images/SOTIF_Intro_gif.gif" alt="SOTIF Validation of Automatic Emergency Braking (ISO 21448)" onerror="this.remove()"></div>
       <div class="info"><h3>SOTIF Validation of Automatic Emergency Braking (ISO 21448)</h3><a href="https://github.com/pradeepmadanagopalan-hash/SOTIF-AEB-Monte-Carlo-Analysis">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="sys">
       <!-- Picture: images/NLP_Intro_gif.gif -->
       <div class="pic"><img src="images/NLP_Intro_gif.gif" alt="NLP Requirements Extraction for Safety-Critical Regulations" onerror="this.remove()"></div>
       <div class="info"><h3>NLP Requirements Extraction for Safety-Critical Regulations</h3><a href="https://github.com/pradeepmadanagopalan-hash/Requirements-Extraction-Engine-NLP">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="sys">
       <!-- Picture: images/TCS_Intro_gif.gif -->
       <div class="pic"><img src="images/TCS_Intro_gif.gif" alt="EV Slip Controller - Digital Twin" onerror="this.remove()"></div>
       <div class="info"><h3>EV Slip Controller - Digital Twin</h3><a href="https://github.com/pradeepmadanagopalan-hash/EV-Slip-Control-Digital-Twin">View GitHub Repository</a></div>
     </article>
-    <article class="proj">
+    <article class="proj" data-cat="sys">
       <!-- Picture: images/DAS_Intro_gif.gif -->
       <div class="pic"><img src="images/DAS_Intro_gif.gif" alt="Model-Based Development of Commercial Vehicle Driver Assistance Systems" onerror="this.remove()"></div>
       <div class="info"><h3>Model-Based Development of Commercial Vehicle Driver Assistance Systems</h3><a href="https://github.com/pradeepmadanagopalan-hash/DAS-Development-Validation-Verification">View GitHub Repository</a></div>
@@ -441,15 +451,23 @@ footer.wrap{padding-bottom:64px;text-align:center}
 </script>
 <script>
 (function(){
-  var tiles=document.querySelectorAll('.proj'), size=6, page=0, pages=Math.ceil(tiles.length/size);
+  var all=Array.from(document.querySelectorAll('.proj')), list=all, size=6, page=0, pages=1;
+  var pick=document.getElementById('pfilter'), pager=document.querySelector('.pager');
   function show(p){
+    pages=Math.ceil(list.length/size);
     page=(p+pages)%pages;
-    tiles.forEach(function(t,j){t.hidden=Math.floor(j/size)!==page});
+    all.forEach(function(t){var j=list.indexOf(t);t.hidden=j<0||Math.floor(j/size)!==page});
     document.getElementById('pcount').textContent=(page+1)+' / '+pages;
+    pager.style.display=pages>1?'':'none';
   }
+  function apply(){
+    list=all.filter(function(t){return pick.value==='all'||t.dataset.cat===pick.value});
+    show(0);
+  }
+  pick.onchange=apply;
   document.getElementById('pprev').onclick=function(){show(page-1)};
   document.getElementById('pnext').onclick=function(){show(page+1)};
-  show(0);
+  apply();
 })();
 </script>
 </body>
